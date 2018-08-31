@@ -16,19 +16,15 @@ Welcome to the Admissions Child Theme wiki! This documentation is intended for a
 
 [[https://github.com/UCF/Admissions-Child-Theme/raw/master/screenshot.png]]
 
-The Admissions Child Theme is a WordPress theme developed by UCF Web Communications, intended for {{Who/What? Brief, 1-2 lines}}.
+The Admissions Child Theme is a WordPress theme developed by UCF Web Communications, intended specifically for the front-facing Undergraduate Admissions website.  It is dependent on the [UCF WordPress Theme](https://github.com/UCF/UCF-WordPress-Theme/) as a parent theme.
 
 This theme is built using the [Athena Framework](https://ucf.github.io/Athena-Framework/), a front-end web framework that provides mobile-first responsive styles tailored to UCF's brand guidelines.  We strongly recommend that both content editors and developers familiarize themselves with the Athena Framework to better understand this theme and how to style content using it.
 
 ### Project goals
-{{Outline or explain, in detail, the specific goals and purpose of this theme, and why it exists.  e.g., "This theme was built to provide a consistent look+feel and user experience for UCF's college websites."}}
-
-{{Clarify any expectations or requirements for sites using this theme; e.g. "This theme is designed to be used as-is without extensive customizations, to ensure the consistent experience across all sites using it; the ability to override functionality provided by this theme is limited."}}
+This theme was built as an extension of the [UCF WordPress Theme](https://github.com/UCF/UCF-WordPress-Theme/) to provide templates and other functionality specifically for the Undergraduate Admissions website.  **Because this theme is designed specifically for use by Undergraduate Admissions, the ability to override functionality provided by this theme is limited.**
 
 ### Should I use this theme on my site?
-{{Include a description of an intended audience, which ties back into the project's goals.  e.g., "This theme is intended for use by UCF staff who manage web communications for any of UCF's top-level colleges."}}
-
-{{If this theme has a specific, narrow audience, consider referring others to a more generic solution, such as the [UCF WordPress Theme](https://github.com/UCF/UCF-WordPress-Theme/) or a third-party premium theme.}}
+This child theme is only intended for use on the UCF Undergraduate Admissions website.  If you require similar functionality or templates included in this theme, please consider forking your own version.  Note that the majority of the templates and functionality used on the Undergraduate Admissions website are provided by the [parent theme](https://github.com/UCF/UCF-WordPress-Theme/), which you may prefer to use instead for your project.
 
 -----
 
@@ -44,7 +40,5 @@ This theme is compatible with the following browsers:
 * Safari: Latest 2 versions (desktop and mobile)
 * Edge: Latest 2 versions
 * Internet Explorer: IE 11
-
-{{Modify this list as needed!}}
 
 Browsers not listed here are not explicitly supported and may not display sites using this theme correctly.
