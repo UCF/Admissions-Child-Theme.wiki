@@ -26,7 +26,7 @@ The plugins listed below are extended upon in this theme--this may include custo
 
 For more information on how these plugins are extended in this theme, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
 
-{{Bulleted list of supported plugins + links to readmes/documentation here}}
+- n/a
 
 -----
 
@@ -66,9 +66,8 @@ That's it! Now you're ready to start adding content.
 
 After [installing this theme](#installation-instructions), you should perform the following configuration steps:
 
+* [Download the parent theme's ACF config file](https://github.com/UCF/UCF-WordPress-Theme/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.
 * [Download this theme's ACF config file](https://github.com/UCF/Admissions-Child-Theme/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.
 * Create and set a static front page under Settings > Reading.
 * Under Appearance > Menus, create a new menu for the header navigation, and assign it to the "Header Menu" display location.
 * If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
-
-{{Add any additional bullet points as necessary}}
