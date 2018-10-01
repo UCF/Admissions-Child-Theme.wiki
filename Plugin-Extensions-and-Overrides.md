@@ -2,7 +2,7 @@ The Admissions Child Theme provides built-in compatibility for the plugins liste
 
 ## [UCF Degree Search Plugin](https://github.com/UCF/UCF-Degree-Search-Plugin)
 - Overrides how degrees returned by the `[ucf-external-degree-list]` shortcode are sorted: college aliases are added to results grouped by college, so that results omit "College of" from the beginning of each college name.
-- Adds the "twocol" layout for the `[ucf-external-degree-list]` shortcode:
+- Adds the "twocol" layout for the `[ucf-external-degree-list]` shortcode, which displays grouped degree results in two columns:
 
   **Example usage:**
 
