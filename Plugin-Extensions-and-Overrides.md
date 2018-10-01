@@ -4,6 +4,8 @@ The Admissions Child Theme provides built-in compatibility for the plugins liste
 - Overrides how degrees returned by the `[ucf-external-degree-list]` shortcode are sorted: college aliases are added to results grouped by college, so that results omit "College of" from the beginning of each college name.
 - Adds the "twocol" layout for the `[ucf-external-degree-list]` shortcode:
 
-  **Example usage:** `[ucf-external-degree-list layout="twocol" sort_by="colleges"]`
+  **Example usage:**
+
+  `[ucf-external-degree-list program_types="bachelor" layout="twocol" sort_by="colleges"]`
 
   ![Two column external degree list example](img/external-degree-list-twocol.jpg)
