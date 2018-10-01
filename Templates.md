@@ -1,4 +1,4 @@
-This theme provides the templates listed below, which you can use to style posts, pages, or other custom post types.
+In addition to the templates made available by the [UCF WordPress Theme](https://github.com/UCF/UCF-WordPress-Theme), this theme provides the templates listed below, which you can use to style posts, pages, or other custom post types.
 
 ## Navigation
 - [Two Column Template](#two-column-template)
