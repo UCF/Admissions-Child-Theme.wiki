@@ -1,35 +1,21 @@
 This theme provides the templates listed below, which you can use to style posts, pages, or other custom post types.
 
 ## Navigation
-- [{{Template 1}}](#{{Template-1}})
-- [{{Template 2}}](#{{Template-2}})
-
-{{Add to this list as necessary}}
+- [Two Column Template](#Two-Column-Template)
 
 -----
 
-## {{Template 1}}
-**Post types:** Post, Page {{Edit this list as needed}}
+## Two Column Template
+**Post types:** Post, Page
 
-![{{Template 1}} examples on desktop and mobile screens](img/template-screenshot.jpg)
-{{Update this screenshot!}}
+![Two Column Template examples on desktop and mobile screens](img/twocol-template.jpg)
 
-{{Briefly explain what this template looks like and what its best use case scenarios might be; e.g. "This template wraps post content in a narrow, fixed-width container; it is best suited for text-heavy content, such as news articles or blog posts."}}
+This template generates a two column layout, placing the primary post content in a wider, left-hand column, and a configurable set of sidebar content in a more narrow, right-hand column.
 
-{{Include any other notable information about this template here--e.g., is it dependent on a custom post type plugin being installed?  Does content hide or rearrange in a unique way on mobile devices?}}
+Lead text can optionally be placed above the two column layout, using the "Lead Text" meta field.
 
------
+Sidebar contents can be assigned and re-arranged as desired using the "Sidebar Contents" meta field.  Sidebar contents can include one or more existing Sections, arbitrary custom content, or up to one existing Spotlight post.  Spotlight posts must use the 'square' or 'vertical' layout to be included here (the 'horizontal' layout is not compatible).
 
-## {{Template 2}}
-**Post types:** Post, Page {{Edit this list as needed}}
+On smaller screen sizes (-md breakpoint/991px and lower), sidebar contents will collapse underneath the primary post content.  A horizontal divider (`hr`) will separate the post content and sidebar contents.
 
-![{{Template 2}} examples on desktop and mobile screens](img/template-screenshot.jpg)
-{{Update this screenshot!}}
-
-{{Briefly explain what this template looks like and what its best use case scenarios might be; e.g. "This template wraps post content in a narrow, fixed-width container; it is best suited for text-heavy content, such as news articles or blog posts."}}
-
-{{Include any other notable information about this template here--e.g., is it dependent on a custom post type plugin being installed?  Does content hide or rearrange in a unique way on mobile devices?}}
-
------
-
-{{Add more template information for every template provided in this theme.}}
+The UCF Section and UCF Spotlight plugins are required to use this template.  See [[the Installation docs|Installation]] for more information.
