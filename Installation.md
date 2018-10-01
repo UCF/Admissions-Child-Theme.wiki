@@ -26,7 +26,7 @@ The plugins listed below are extended upon in this theme--this may include custo
 
 For more information on how these plugins are extended in this theme, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
 
-- n/a
+- [UCF Degree Search](https://github.com/UCF/UCF-Degree-Search-Plugin)
 
 -----
 
